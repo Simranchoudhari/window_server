@@ -1,0 +1,14 @@
+{"timestamp": "2025-08-07T11:29:03.103236", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T11:39:34.814098", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T11:39:39.863845", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T11:39:44.905486", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T11:39:49.966981", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:36:04.330587", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:36:09.377662", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:36:14.457015", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:53:42.636728", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:53:47.698773", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:53:52.757105", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:53:57.810200", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:54:02.883933", "event": "SERVER_SWITCH", "old_active_server": 5000, "new_active_server": 5001, "reason": "Active server failed heartbeat check."}
+{"timestamp": "2025-08-07T12:54:07.953782", "event": "SERVER_SWITCH", "old_active_server": 5001, "new_active_server": 5000, "reason": "Active server failed heartbeat check."}
